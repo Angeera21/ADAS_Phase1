@@ -1,0 +1,18 @@
+# Ignore YOLOv8 output
+runs/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large videos
+videos/*.mp4
+videos/*.avi
+
+# Ignore environment files
+.env
+venv/
