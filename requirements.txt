@@ -1,5 +1,18 @@
-ultralytics
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Object Detection
+ultralytics>=8.0.0   # YOLOv8 for pseudo-labeling
+pycocotools          # COCO-style dataset handling
+
+# Data & Image Processing
 opencv-python
+Pillow
 matplotlib
-torch
+tqdm
+
+# Utils
+tensorboard
 numpy
