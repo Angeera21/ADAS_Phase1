@@ -32,7 +32,6 @@ events.out.tfevents.*
 *.ckpt
 checkpoints/
 weights/
-models/
 
 # Data (ignore big stuff but allow small configs)
 data/
